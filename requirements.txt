@@ -1,0 +1,3 @@
+python-osc>=1.8.3
+sounddevice>=0.4.6
+numpy>=1.23
